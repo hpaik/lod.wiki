@@ -1,1 +1,1 @@
-https://github.com/ceurws/lod.wiki.git
+https://github.com/ceurws/lod/wiki/SemPub2017
